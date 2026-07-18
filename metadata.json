@@ -1,0 +1,6 @@
+{
+  "name": "SIM Casemix RS Sebening Kasih",
+  "description": "Sistem Informasi Manajemen Casemix Internal RS Sebening Kasih terintegrasi coding ICD-10/ICD-9, INA-CBG, verifikasi klaim, monitoring pendapatan, dan AI clinical assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
